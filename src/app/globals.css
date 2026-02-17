@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* ========================================
+   THEME — Coastal Agrarian Luxury
+   ======================================== */
+@theme inline {
+  /* Keyframes */
+  --animate-fadeUp: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Core Palette */
+  --color-navy: #2C3E50;
+  --color-navy-light: #3D5266;
+  --color-navy-dark: #1A2530;
+  --color-cloud: #F0EEE9;
+  --color-cloud-warm: #F7F5F0;
+  --color-olive: #7D8471;
+  --color-olive-light: #9BA08F;
+  --color-olive-dark: #5F6654;
+  --color-bronze: #A8896C;
+  --color-bronze-light: #C4A882;
+  --color-bronze-dark: #8A6F54;
+  --color-white: #FEFDFB;
+  --color-black: #1A1A1A;
+
+  /* Semantic */
+  --color-background: var(--color-cloud);
+  --color-foreground: var(--color-navy);
+  --color-surface: var(--color-white);
+  --color-muted: rgba(44, 62, 80, 0.7);
+  --color-border: rgba(44, 62, 80, 0.12);
+
+  /* Typography */
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-dm-sans);
+
+  /* Sizing */
+  --container-narrow: 960px;
+  --container-default: 1280px;
+  --container-wide: 1440px;
+}
+
+/* ========================================
+   BASE STYLES
+   ======================================== */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  background-color: var(--color-cloud);
+  color: var(--color-navy);
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+.container-default {
+  width: min(var(--container-default), 90vw);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container-narrow {
+  width: min(var(--container-narrow), 85vw);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container-wide {
+  width: min(var(--container-wide), 94vw);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Label typography */
+.label {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-bronze);
+}
+
+/* Noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}

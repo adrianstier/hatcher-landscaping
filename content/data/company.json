@@ -1,0 +1,135 @@
+{
+  "name": {
+    "legal": "HATCHER LANDSCAPE AND CONSTRUCTION",
+    "dba": "HATCHER LANDSCAPE CONSTRUCTION",
+    "display": "Hatcher Landscape Construction",
+    "short": "HatcherSB",
+    "logoText": "HATCHER landscape construction"
+  },
+  "owner": {
+    "name": "Ben Owen Hatcher",
+    "title": "Owner/CEO/President",
+    "veteran": true,
+    "education": "University of California Santa Barbara",
+    "bio": "Ben grew up in Spokane, Washington where his love of the outdoors began. At a very early age, he worked at a local nursery and eventually started his own business in high school installing ponds for friends and family. After graduating high school he entered the Coast Guard where he had the opportunity to circumnavigate the world and visit over 30 countries.\n\nAfter exiting the military he decided to move to Santa Barbara and graduated from the University of California Santa Barbara. Ben wanted to start a company where he was doing more than just executing landscape plans, but more so creating spaces that his clients could enjoy, creating memories for years to come. Years of hands-on experience between Ben and the Hatcher Landscape crew provides the background to their practical, creative approach to bringing your vision to life.\n\nBen lives in Santa Barbara with his wife and their identical twin boys."
+  },
+  "taglines": [
+    "Locally and Veteran owned company",
+    "Specializes in creating functional outdoor living spaces that are both low maintenance and reduce water usage",
+    "Collaborates with clients by doing on-site design to create a landscape plan that best fits your needs",
+    "Over 20 years of experience providing local knowledge, expertise and vision to create a sustainable, water wise landscape",
+    "Passion is transforming outdoor spaces"
+  ],
+  "homepageCopy": "Hatcher Landscape Construction is a locally and Veteran owned company located in the Santa Barbara area. We specialize in creating functional outdoor living spaces that are both low maintenance and reduce water usage. We love to collaborate with clients by doing on-site design to create a landscape plan that best fits your needs.",
+  "contact": {
+    "phone": "(805) 319-5786",
+    "phoneRaw": "8053195786",
+    "email": "ben@hatcherSB.com",
+    "address": {
+      "street": "5534 Capellia Way",
+      "city": "Santa Barbara",
+      "state": "CA",
+      "zip": "93111",
+      "full": "5534 Capellia Way, Santa Barbara, CA 93111"
+    }
+  },
+  "serviceAreas": [
+    "Santa Barbara",
+    "Montecito",
+    "Carpinteria",
+    "Goleta",
+    "Santa Ynez Valley"
+  ],
+  "license": {
+    "number": "1074217",
+    "classification": "C27 — LANDSCAPING",
+    "entityType": "Corporation",
+    "issued": "March 23, 2021",
+    "expires": "March 31, 2027",
+    "status": "Active",
+    "bond": {
+      "amount": "$15,000",
+      "company": "Old Republic Surety Company",
+      "bondNumber": "W150402215"
+    },
+    "workersComp": {
+      "company": "National Liability & Fire Insurance Company",
+      "status": "Active"
+    }
+  },
+  "ratings": {
+    "bbb": {
+      "rating": "A+",
+      "accredited": false,
+      "complaints": 0
+    },
+    "buildZoom": {
+      "score": 93,
+      "percentile": "top 27% of 336,931 California contractors",
+      "stars": 5
+    }
+  },
+  "social": {
+    "website": "https://www.hatchersb.com",
+    "instagram": {
+      "handle": "@hatcherlandscape805",
+      "url": "https://www.instagram.com/hatcherlandscape805/"
+    },
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/ben-hatcher-37058083/"
+    },
+    "bbb": {
+      "url": "https://www.bbb.org/us/ca/santa-barbara/profile/landscape-contractors/hatcher-landscape-1236-92081988"
+    },
+    "buildZoom": {
+      "url": "https://www.buildzoom.com/contractor/hatcher-landscape-construction"
+    }
+  },
+  "businessStarted": "March 23, 2021",
+  "copyright": "2021 Hatcher Landscape Construction",
+  "footerText": "phone: 805-319-5786 | license #1074217\nLOCATION OF SERVICES: Santa Barbara, Montecito, Carpinteria, Goleta, and Santa Ynez Vally",
+  "videos": [
+    {
+      "title": "Hatcher Landscape Construction BEFORE & AFTER in Goleta, CA",
+      "client": "C. Meleno, Goleta",
+      "url": "https://www.youtube.com/watch?v=ZOdyt7qwVT4",
+      "embedUrl": "https://www.youtube.com/embed/ZOdyt7qwVT4",
+      "videoId": "ZOdyt7qwVT4"
+    },
+    {
+      "title": "Before and After Landscape: Atascadero St., Santa Barbara, CA",
+      "url": "https://www.youtube.com/watch?v=SD3q2DrMdTU",
+      "embedUrl": "https://www.youtube.com/embed/SD3q2DrMdTU",
+      "videoId": "SD3q2DrMdTU"
+    }
+  ],
+  "navigation": [
+    { "label": "home", "path": "/" },
+    { "label": "services", "path": "/services" },
+    { "label": "outdoor lighting", "path": "/outdoorlighting" },
+    { "label": "projects", "path": "/projects" },
+    { "label": "videos", "path": "/work-videos" },
+    { "label": "about & reviews", "path": "/about" },
+    { "label": "contact", "path": "/contact" },
+    { "label": "SB rebate program", "path": "/santabarbarawaterwiserebate" }
+  ],
+  "rebateProgram": {
+    "title": "CITY OF SANTA BARBARA - Easy on the Eyes Water Wise",
+    "heading": "Sustainable Lawn Replacement Rebate — Save Water, Save Money, Save Your Lawn!",
+    "description": "Santa Barbara County homeowners, are you ready to embrace a water-wise landscape? Take advantage of the Sustainable Lawn Replacement Rebate and Downspout Disconnect Incentive! We specialize in designing and installing beautiful, low-water landscapes. The City's Sustainable Lawn Replacement Rebate provides incentives to help offset the cost of replacing water-thirsty lawns and irrigation with water-wise plants and efficient irrigation. Projects must be approved in advance. Rebate amount is based upon square footage of lawn removed.",
+    "rebateAmount": "$2.00 / square foot of eligible lawn replaced",
+    "caps": {
+      "singleFamily": "Single Family Residential and Small Multi-Family Residential (1-4 dwelling units): $1,500 maximum rebate",
+      "commercial": "Commercial and Large Multi-Family Residential (5+ dwelling units): $2,500 per meter serving irrigation, maximum of $5,000 per property"
+    },
+    "services": [
+      "Design a stunning, water-efficient landscape",
+      "Remove your old lawn",
+      "Install drought-tolerant plants",
+      "Implement efficient irrigation systems",
+      "Disconnect downspouts to capture rainwater",
+      "and more!"
+    ],
+    "promoText": "Our passion is transforming outdoor spaces in Santa Barbara, Goleta, Montecito, and Carpinteria. As trusted landscapers, we design safe and enjoyable outdoor spaces for single families and families with children and pets. Our focus is on creating low-maintenance, environmentally friendly landscapes that are perfect for everyday use. Let us create your dream outdoor space!"
+  }
+}

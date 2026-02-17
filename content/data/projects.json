@@ -1,0 +1,61 @@
+{
+  "projects": [
+    {
+      "name": "Isabella Lane",
+      "location": "Montecito",
+      "neighborhood": "Montecito",
+      "label": "NEW LOOK",
+      "workItems": [
+        "Demolition phase; removed a deck, hedges, stumps, took away 40 yards of soil",
+        "Drainage; created a French drain for the backyard",
+        "Lighting installation",
+        "Artificial grass installment against the existing rocks",
+        "Planting more than 75 5-gallon and 1-gallon plants and more"
+      ],
+      "imagePrefix": "isabella-lane"
+    },
+    {
+      "name": "Montros Place",
+      "location": "Santa Barbara",
+      "neighborhood": "Santa Barbara",
+      "label": "NEW LOOK",
+      "workItems": [
+        "Demolition out concrete in the backyard",
+        "Planting more than 75 5-gallon and 1-gallon plants and more"
+      ],
+      "imagePrefix": "montros-place"
+    },
+    {
+      "name": "Bel Air Knolls",
+      "location": "Santa Barbara",
+      "neighborhood": "Bel Air Knolls",
+      "label": "NEW LOOK",
+      "workItems": [],
+      "imagePrefix": "bel-air-knolls"
+    },
+    {
+      "name": "Olive Mill Road",
+      "location": "Montecito",
+      "neighborhood": "Montecito",
+      "label": "NEW LOOK",
+      "workItems": [],
+      "imagePrefix": "olive-mill-road"
+    },
+    {
+      "name": "Dolores Ave.",
+      "location": "Santa Barbara",
+      "neighborhood": "Santa Barbara",
+      "label": "NEW LOOK",
+      "workItems": [],
+      "imagePrefix": "dolores-ave"
+    },
+    {
+      "name": "Mesa",
+      "location": "Santa Barbara",
+      "neighborhood": "Mesa",
+      "label": "NEW LOOK",
+      "workItems": [],
+      "imagePrefix": "mesa"
+    }
+  ]
+}
