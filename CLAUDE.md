@@ -1,3 +1,7 @@
+> December 2, 2026 implementation update: all 12 public pages now have bespoke Coastal Estate layouts, including six project details. Read `docs/bespoke-implementation.md` for verified source corrections, test results and remaining launch requirements. `content/data/projects.json` and `content/data/media.json` are the current portfolio sources. No commit, push or deployment has occurred.
+
+> December 2, 2026 direction: the user requested the Coastal Estate palette, preservation of the white H and truck navy, and an in-place audit/improvement. `docs/coastal-estate-audit.md` supersedes the earlier palette and proposed stack below. Truck paint match remains unverified. See `docs/content-workflow.md` for the current email handoff and editorial process. No CMS/backend or deployment should be inferred from older plans.
+
 # Hatcher Landscape Construction - Website Rebuild
 
 ## Project Overview

@@ -1,121 +1,105 @@
+import Image from "next/image";
 import Link from "next/link";
-import { NAV_LINKS, SERVICE_AREAS, company } from "@/lib/data";
-
+import { company, NAV_LINKS } from "@/lib/data";
 export function Footer() {
   return (
-    <footer className="bg-navy pt-16 pb-10 md:pt-20">
-      <div className="container-default">
-        {/* Top Grid */}
-        <div className="grid grid-cols-1 gap-10 border-b border-white/8 pb-12 sm:grid-cols-2 lg:grid-cols-4">
-          {/* Brand */}
+    <footer className="bg-navy text-white border-t border-white/20">
+      <div className="shell py-14">
+        <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div>
-            <h3 className="font-display text-[22px] font-medium text-white mb-4">
-              Hatcher Landscape Construction
-            </h3>
-            <p className="max-w-[300px] text-sm leading-relaxed text-white/50">
-              Creating sustainable, water-wise outdoor living spaces across
-              Santa Barbara County. Veteran owned. Locally operated.
+            <Link
+              href="/"
+              className="inline-flex items-center gap-4"
+              aria-label="Hatcher Landscape Construction home"
+            >
+              <Image
+                src="/images/homepage_0.png"
+                alt=""
+                width={65}
+                height={52}
+                className="brightness-0 invert"
+              />
+              <span className="font-display text-2xl tracking-wide">
+                HATCHER
+                <span className="block font-body text-[10px] tracking-[.12em] mt-1">
+                  LANDSCAPE CONSTRUCTION
+                </span>
+              </span>
+            </Link>
+            <p className="mt-6 text-sm leading-7 text-white/80 max-w-xs">
+              Locally and veteran owned.
+              <br />
+              Santa Barbara, California.
+              <br />
+              C27 Landscaping · License #{company.license.number}
             </p>
           </div>
-
-          {/* Navigation */}
-          <div>
-            <h4 className="label mb-5 text-bronze-light">Navigation</h4>
-            <ul className="space-y-2.5">
-              {NAV_LINKS.map((link) => (
-                <li key={link.href}>
+          <nav aria-label="Footer navigation">
+            <ul className="grid grid-cols-2 gap-x-5">
+              {NAV_LINKS.map((l) => (
+                <li key={l.href}>
                   <Link
-                    href={link.href}
-                    className="text-sm text-white/50 transition-colors hover:text-white/90"
+                    className="inline-flex min-h-11 items-center text-sm hover:underline"
+                    href={l.href}
                   >
-                    {link.label}
+                    {l.label}
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link
-                  href="/water-wise-rebate"
-                  className="text-sm text-white/50 transition-colors hover:text-white/90"
-                >
-                  Water-Wise Rebate
-                </Link>
-              </li>
             </ul>
-          </div>
-
-          {/* Service Areas */}
+            <Link
+              className="inline-flex min-h-11 items-center text-sm hover:underline"
+              href="/water-wise-rebate"
+            >
+              Water-wise rebate guide
+            </Link>
+          </nav>
           <div>
-            <h4 className="label mb-5 text-bronze-light">Service Areas</h4>
-            <ul className="space-y-2.5">
-              {SERVICE_AREAS.map((area) => (
-                <li key={area}>
-                  <span className="text-sm text-white/50">{area}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Contact */}
-          <div>
-            <h4 className="label mb-5 text-bronze-light">Contact</h4>
-            <ul className="space-y-2.5">
-              <li>
-                <a
-                  href={`tel:${company.contact.phoneRaw}`}
-                  className="text-sm text-white/50 transition-colors hover:text-white/90"
-                >
-                  {company.contact.phone}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${company.contact.email}`}
-                  className="text-sm text-white/50 transition-colors hover:text-white/90"
-                >
-                  {company.contact.email}
-                </a>
-              </li>
-              <li>
-                <span className="text-sm text-white/50">
-                  License #{company.license.number}
-                </span>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        {/* Bottom */}
-        <div className="flex flex-col items-center justify-between gap-4 pt-8 sm:flex-row">
-          <p className="text-[13px] text-white/30">
-            &copy; {new Date().getFullYear()} Hatcher Landscape Construction.
-            All rights reserved.
-          </p>
-          <div className="flex gap-5">
             <a
+              className="block py-3 text-sm"
+              href={`tel:${company.contact.phoneRaw}`}
+            >
+              {company.contact.phone}
+            </a>
+            <a
+              className="block py-3 text-sm"
+              href={`mailto:${company.contact.email}`}
+            >
+              {company.contact.email}
+            </a>
+            <a
+              className="inline-flex min-h-11 items-center text-sm underline underline-offset-4"
               href={company.social.instagram.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[13px] text-white/40 transition-colors hover:text-bronze-light"
             >
-              Instagram
+              Follow the work on Instagram ↗
             </a>
-            <a
-              href={company.social.linkedin.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[13px] text-white/40 transition-colors hover:text-bronze-light"
-            >
-              LinkedIn
-            </a>
-            <a
-              href={`https://www.youtube.com/watch?v=${company.videos[0].videoId}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[13px] text-white/40 transition-colors hover:text-bronze-light"
-            >
-              YouTube
-            </a>
+            <div className="flex gap-5">
+              <a
+                className="inline-flex min-h-11 items-center text-xs underline underline-offset-4"
+                href={company.social.linkedin.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                className="inline-flex min-h-11 items-center text-xs underline underline-offset-4"
+                href={company.videos[0].url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                YouTube
+              </a>
+            </div>
           </div>
+        </div>
+        <div className="mt-12 flex flex-wrap gap-5 justify-between border-t border-white/20 pt-6 text-xs text-white/80">
+          <p>© {new Date().getFullYear()} Hatcher Landscape Construction</p>
+          <p>
+            Santa Barbara · Montecito · Carpinteria · Goleta · Santa Ynez Valley
+          </p>
         </div>
       </div>
     </footer>

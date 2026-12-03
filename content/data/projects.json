@@ -6,13 +6,26 @@
       "neighborhood": "Montecito",
       "label": "NEW LOOK",
       "workItems": [
-        "Demolition phase; removed a deck, hedges, stumps, took away 40 yards of soil",
-        "Drainage; created a French drain for the backyard",
-        "Lighting installation",
-        "Artificial grass installment against the existing rocks",
-        "Planting more than 75 5-gallon and 1-gallon plants and more"
+        "Gravity wall installed for more livable space",
+        "3.5'' to 4'' inch deep flagstone and artificial turf added to extend the living area",
+        "Gravel installed in between the plants and flagstone",
+        "Pathway light added around the landscape",
+        "Uplight added to all trees, achieving a beautiful landscape after dark",
+        "Stepping stones spaced along the pathway",
+        "New plants added to the property"
       ],
-      "imagePrefix": "isabella-lane"
+      "imagePrefix": "isabella-lane",
+      "slug": "isabella-lane",
+      "headline": "Stone paths after dusk",
+      "summary": "Flagstone, stepping stones and lighting extend the garden into the evening.",
+      "category": "Stone · planting · lighting",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 29,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": ["/images/isabella-lane-completed-1.jpg"]
     },
     {
       "name": "Montros Place",
@@ -20,42 +33,174 @@
       "neighborhood": "Santa Barbara",
       "label": "NEW LOOK",
       "workItems": [
-        "Demolition out concrete in the backyard",
-        "Planting more than 75 5-gallon and 1-gallon plants and more"
+        "Construction of rock wall foundation",
+        "Addition of metal edging to the perimeter of the fire pit",
+        "Gas line repair",
+        "Down lights and up lights for garden and individual plants",
+        "Measurement of grass",
+        "Cut grass according to insertion measurements",
+        "Consistent irrigation installation for each plant",
+        "Water fountain installation in front and back of the property",
+        "Custom/handmade garden boxes",
+        "Unique plant selection and placement",
+        "Mulch, fertilizer, and worm castings provided to all plants to provide nutrients and protection"
       ],
-      "imagePrefix": "montros-place"
+      "imagePrefix": "montros-place",
+      "slug": "montros-place",
+      "headline": "A garden to grow in",
+      "summary": "Handmade garden boxes, fountains and planting along a measured path.",
+      "category": "Garden boxes · water · planting",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 60,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": [
+        "/images/montros-place-completed-1.jpg",
+        "/images/montros-place-completed-2.jpg"
+      ]
     },
     {
       "name": "Bel Air Knolls",
       "location": "Santa Barbara",
       "neighborhood": "Bel Air Knolls",
       "label": "NEW LOOK",
-      "workItems": [],
-      "imagePrefix": "bel-air-knolls"
+      "workItems": [
+        "Demolition phase; removed a deck, hedges, stumps, took away 40 yards of soil",
+        "Installed irrigation system",
+        "Ran electrical",
+        "Installed wood retaining wall",
+        "Installed artificial turf",
+        "Installed string lighting",
+        "Installed gravel",
+        "Built and installed veggie beds",
+        "Installed hedge, fruit trees, and plants"
+      ],
+      "imagePrefix": "bel-air-knolls",
+      "slug": "bel-air-knolls",
+      "headline": "Room for a backyard evening",
+      "summary": "A cleared site rebuilt with retaining work, turf, vegetable beds and string lighting.",
+      "category": "Site preparation · turf · lighting",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 94,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": [
+        "/images/bel-air-knolls-completed-1.jpg",
+        "/images/bel-air-knolls-completed-2.jpg"
+      ]
     },
     {
       "name": "Olive Mill Road",
       "location": "Montecito",
       "neighborhood": "Montecito",
       "label": "NEW LOOK",
-      "workItems": [],
-      "imagePrefix": "olive-mill-road"
+      "workItems": [
+        "Graded everything in backyard and front",
+        "Ran electrical outlets to the back",
+        "Gas line, stub out for the fire pit",
+        "Drainage; created a French drain for the backyard",
+        "Installed new irrigation system",
+        "Installed flagstone patio",
+        "Installed plants",
+        "Relocated on-site boulders into the design",
+        "Collaborated with the owner to implement the design",
+        "Coordinated new concrete addition",
+        "Coordinated the fence install",
+        "Coordinated the gravel",
+        "Coordinated the chip sealed the driveway"
+      ],
+      "imagePrefix": "olive-mill-road",
+      "slug": "olive-mill-road",
+      "headline": "Gathering beneath the trees",
+      "summary": "A flagstone patio and relocated boulders connect the garden to a fire-pit area.",
+      "category": "Flagstone · drainage · planting",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 120,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": [
+        "/images/olive-mill-road-completed-1.jpg",
+        "/images/olive-mill-road-completed-2.jpg"
+      ]
     },
     {
       "name": "Dolores Ave.",
       "location": "Santa Barbara",
       "neighborhood": "Santa Barbara",
       "label": "NEW LOOK",
-      "workItems": [],
-      "imagePrefix": "dolores-ave"
+      "workItems": [
+        "Lighting installation",
+        "Installed new irrigation system",
+        "Installed new sprinkler system",
+        "New hose bibbs",
+        "Gravity wall",
+        "Natural stone rock wall",
+        "Artificial grass installment against the existing rocks",
+        "Turf border",
+        "New mulch from top to bottom",
+        "Installed plants and olive trees"
+      ],
+      "imagePrefix": "dolores-ave",
+      "slug": "dolores-ave",
+      "headline": "Working with the hillside",
+      "summary": "Stone walls, irrigation and planting give structure to the sloping garden.",
+      "category": "Stone walls · irrigation · planting",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 146,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": [
+        "/images/dolores-ave-completed-1.jpg",
+        "/images/dolores-ave-completed-2.jpg"
+      ]
     },
     {
       "name": "Mesa",
       "location": "Santa Barbara",
       "neighborhood": "Mesa",
       "label": "NEW LOOK",
-      "workItems": [],
-      "imagePrefix": "mesa"
+      "workItems": [
+        "Demolition out concrete in the backyard",
+        "Softscape demo or plants, grass, and trees",
+        "Soil amendments",
+        "Relocation of the Agave attenuata on the site",
+        "Planting more than 75 5-gallon and 1-gallon plants and more",
+        "Installation of soil for plants and trees.",
+        "Mix into planting spaces for amendments",
+        "12 yards of compost to mix with soil on site",
+        "New gas line installation and connection to the gas meter for the fire pit area",
+        "Electrical, waterproof outlet",
+        "Install five outlets around the backyard",
+        "Complete irrigation installation",
+        "TURF installation; includes installation of gopher wire, weed fabric, road base, D/G, turf, infill, and power brush the infill in",
+        "Artificial lawn, style, and type according to the client's wishes",
+        "Landscape arch",
+        "Roadbase (13 yards) is a blend of gravel and fine materials, which when compacted will form a hard surface with a high level of mechanical strength",
+        "Four yards of the base, border, metal edging (for gravel and lawn) 3/16\" thick steel, black finish ROCKS",
+        "Install 8 large boulders around the turf to accent the turf. One-third of the rock is inside the turf. Plant some grasses around rocks to soften the turf for kids",
+        "Install bigger boulders around the landscape to shape the trees and also some of the plantings.",
+        "Total installation of  7 tons of boulders on site"
+      ],
+      "imagePrefix": "mesa",
+      "slug": "mesa",
+      "headline": "A yard for the whole family",
+      "summary": "Planting, boulders and play space brought together in a multi-use backyard.",
+      "category": "Planting · turf · boulders",
+      "source": {
+        "file": "assets/raw-data/projects.json",
+        "sectionIndex": 170,
+        "url": "https://www.hatchersb.com/projects",
+        "checked": "2026-12-02"
+      },
+      "images": []
     }
   ]
 }

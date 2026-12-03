@@ -2,7 +2,20 @@
 
 Modern website rebuild for [Hatcher Landscape Construction](https://www.hatchersb.com), a veteran-owned landscaping company serving Santa Barbara, Montecito, Carpinteria, Goleta, and Santa Ynez Valley.
 
-## Status
+## Current development status — December 2, 2026
+
+The Next.js frontend is implemented. The earlier checklist below describes historical planning and is superseded by this status. Local improvements are on `development/coastal-estate-audit`; nothing has been committed, pushed or deployed in this audit.
+
+- [Audit, design direction and file-level roadmap](docs/coastal-estate-audit.md)
+- [Bespoke design plan: page treatments, content, interactions and build sequence](docs/bespoke-design-plan.md)
+- [Implemented pages, source corrections and verification](docs/bespoke-implementation.md)
+- Local desktop/mobile review gallery: `output/bespoke/index.html` (generated artifacts, not committed).
+- [Content editing and inquiry workflow](docs/content-workflow.md)
+- Run `npm install`, `npm run dev` for local development; `npm run build` and `npm start` for a production-mode preview.
+- The inquiry form prepares an email for the visitor to review and send. There is no backend delivery, CMS or lead store yet.
+- The Coastal Estate palette and existing-photo permissions were confirmed by the user on December 2, 2026. The existing H silhouette is preserved. See [Adobe Stock candidates](docs/adobe-stock-shortlist.md) for supplemental asset research.
+
+## Historical planning status
 
 - [x] Scrape original Wix site (all 9 pages)
 - [x] Download all images (138 assets)

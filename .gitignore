@@ -28,3 +28,7 @@ npm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local browser review artifacts
+/output/
+/.playwright-cli/

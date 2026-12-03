@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { useSearchParams } from "next/navigation";
+import { company } from "@/lib/data";
 
 const SERVICE_OPTIONS = [
   "Hardscape",
@@ -20,43 +22,49 @@ export function ContactForm() {
   const [phone, setPhone] = useState("");
   const [projectType, setProjectType] = useState("");
   const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
+  const [area, setArea] = useState("");
+  const [timing, setTiming] = useState("");
+  const reference = useSearchParams().get("project")?.slice(0, 100) || "";
+  const [emailDraft, setEmailDraft] = useState("");
 
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    // In production, this would POST to an API route
-    setSubmitted(true);
-  }
-
-  if (submitted) {
-    return (
-      <div className="mt-8 text-center">
-        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-olive/10">
-          <svg className="h-8 w-8 text-olive" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-          </svg>
-        </div>
-        <h3 className="font-display text-2xl text-navy">Thank You!</h3>
-        <p className="mt-2 text-navy/60">
-          We&apos;ve received your inquiry and will get back to you within one
-          business day.
-        </p>
-      </div>
+    const body = `Name: ${name.trim()}\nEmail: ${email.trim()}\nPhone: ${phone.trim()}\nProject type: ${projectType || "Not specified"}\nProperty area: ${area.trim() || "Not specified"}\nTiming: ${timing.trim() || "Not specified"}\nProject reference: ${reference || "None"}\n\n${message.trim()}`;
+    setEmailDraft(
+      `mailto:${company.contact.email}?subject=${encodeURIComponent("Landscape project inquiry")}&body=${encodeURIComponent(body)}`,
     );
   }
 
   const inputClass =
-    "w-full border border-navy/12 bg-cloud-warm px-4 py-3 font-body text-sm text-navy placeholder:text-navy/40 focus:border-bronze focus:outline-none transition-colors";
+    "w-full border border-navy/12 bg-cloud-warm px-4 py-3 font-body text-sm text-navy placeholder:text-navy/75 focus:border-navy transition-colors";
 
   return (
-    <form onSubmit={handleSubmit} className="mt-6 space-y-5">
+    <form
+      onSubmit={handleSubmit}
+      onChange={() => setEmailDraft("")}
+      className="mt-6 space-y-5"
+      aria-describedby="inquiry-help"
+    >
+      <p id="inquiry-help" className="text-sm leading-relaxed text-navy/80">
+        This form prepares an email. It does not send or save your inquiry.
+        Review and send it in your email app, or call{" "}
+        <a className="underline" href={`tel:${company.contact.phoneRaw}`}>
+          {company.contact.phone}
+        </a>
+        .
+      </p>
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive">
+          <label
+            htmlFor="name"
+            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+          >
             Name *
           </label>
           <input
             id="name"
+            autoComplete="name"
+            maxLength={100}
             type="text"
             required
             value={name}
@@ -66,11 +74,16 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="phone" className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive">
+          <label
+            htmlFor="phone"
+            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+          >
             Phone *
           </label>
           <input
             id="phone"
+            autoComplete="tel"
+            maxLength={40}
             type="tel"
             required
             value={phone}
@@ -82,11 +95,16 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive">
+        <label
+          htmlFor="email"
+          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+        >
           Email *
         </label>
         <input
           id="email"
+          autoComplete="email"
+          maxLength={254}
           type="email"
           required
           value={email}
@@ -97,7 +115,10 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="projectType" className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive">
+        <label
+          htmlFor="projectType"
+          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+        >
           Project Type
         </label>
         <select
@@ -115,12 +136,54 @@ export function ContactForm() {
         </select>
       </div>
 
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label
+            htmlFor="area"
+            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+          >
+            Property area
+          </label>
+          <input
+            id="area"
+            autoComplete="address-level2"
+            maxLength={100}
+            value={area}
+            onChange={(e) => setArea(e.target.value)}
+            placeholder="City or neighborhood"
+            className={inputClass}
+          />
+        </div>
+        <div>
+          <label
+            htmlFor="timing"
+            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+          >
+            Timing (optional)
+          </label>
+          <input
+            id="timing"
+            maxLength={100}
+            value={timing}
+            onChange={(e) => setTiming(e.target.value)}
+            placeholder="When are you considering?"
+            className={inputClass}
+          />
+        </div>
+      </div>
+      {reference && (
+        <p className="text-sm">Project that caught your eye: {reference}</p>
+      )}
       <div>
-        <label htmlFor="message" className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive">
+        <label
+          htmlFor="message"
+          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-olive"
+        >
           Tell Us About Your Project
         </label>
         <textarea
           id="message"
+          maxLength={1200}
           rows={5}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
@@ -131,10 +194,31 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="w-full bg-bronze px-9 py-4 font-body text-sm font-medium uppercase tracking-wider text-white transition-all duration-400 hover:-translate-y-0.5 hover:bg-bronze-dark sm:w-auto"
+        className="w-full bg-sand px-9 py-4 font-body text-sm font-medium uppercase tracking-wider text-navy transition-all duration-400 hover:-translate-y-0.5 hover:bg-white sm:w-auto"
       >
-        Send Inquiry
+        Prepare Email
       </button>
+      {emailDraft && (
+        <div
+          role="status"
+          className="border-l-2 border-navy bg-cloud p-5 text-sm leading-relaxed"
+        >
+          <p>Your email is ready to review. Nothing has been sent.</p>
+          <a
+            href={emailDraft}
+            className="mt-3 inline-flex min-h-11 items-center font-semibold underline"
+          >
+            Open email app
+          </a>
+          <p className="mt-2">
+            If your email app does not open, email{" "}
+            <a className="underline" href={`mailto:${company.contact.email}`}>
+              {company.contact.email}
+            </a>{" "}
+            directly. Your details remain in the form above.
+          </p>
+        </div>
+      )}
     </form>
   );
 }

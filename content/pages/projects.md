@@ -1,3 +1,5 @@
+> Corrected December 2, 2026: this early extraction misassigned task lists. Use `content/data/projects.json`, reconciled to the standalone task blocks in `assets/raw-data/projects.json`, and `docs/bespoke-implementation.md`. The original extraction below is retained as historical evidence.
+
 ---
 # Page: Projects
 # Old URL: /projects
