@@ -62,3 +62,7 @@ Adrian confirmed the outstanding brand and existing-photo permission items. The 
 ## Licensed photography integrated — December 3, 2026
 
 Five Adobe Stock photographs are now integrated into Services and the water-wise guide, with reference-image captions and optimized WebP copies. The project portfolio remains company photography. See [asset implementation and verification](adobe-stock-shortlist.md#website-implementation--december-3-2026). Local preview is now http://localhost:3110. Build, TypeScript, lint and eight route/viewport checks passed; no deployment.
+
+## GitHub push and hosting — December 3, 2026
+
+User-authorized implementation commit `921b853` was pushed to `development/coastal-estate-audit`. Vercel authentication completed and the first deployment succeeded, with production alias https://hatcher-landscaping.vercel.app. Vercel treated the initial deployment as production for this new project; the existing hatchersb.com domain was not changed. The remote build completed successfully, including TypeScript and static page generation. GitHub is connected to the Vercel project. Deployment success was verified through CLI output; no hosted browser audit or physical-phone check has been performed. Inquiry delivery remains email preparation only.
