@@ -107,19 +107,16 @@ export default function RebatePage() {
               src: "water-wise-garden",
               alt: "Succulents, shrubs and boulders arranged beside a paved front entrance",
               label: "Layers of planting",
-              credit: "Simone",
             },
             {
               src: "dry-creek-garden",
               alt: "A dry creek bed of rounded stones bordered by purple and yellow flowers",
               label: "A stone-lined garden",
-              credit: "Simone",
             },
             {
               src: "california-front-garden",
               alt: "A California house with tiled steps and planting cascading over low garden walls",
               label: "A planted approach",
-              credit: "Roger Sloan",
             },
           ].map((photo) => (
             <figure key={photo.src}>
@@ -133,7 +130,6 @@ export default function RebatePage() {
               </div>
               <figcaption>
                 <span>{photo.label}</span>
-                <small>{photo.credit} / Adobe Stock</small>
               </figcaption>
             </figure>
           ))}
